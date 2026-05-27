@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "PowerShell(claude mcp *)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(npm install *)",
+      "PowerShell(findskill search *)",
+      "PowerShell(npx --yes skills find)",
+      "PowerShell(npx skills find coding)",
+      "PowerShell(npx skills find ai-skill)",
+      "PowerShell(npm search *)",
+      "PowerShell(npx skills find \"ai skill\")",
+      "PowerShell(npx skills find \"ui-ux-pro-max\")",
+      "PowerShell(npx skills find \"superpowers\")",
+      "PowerShell(npx skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max --yes)",
+      "PowerShell(npx skills add obra/superpowers@brainstorming --yes)",
+      "PowerShell(winget install *)",
+      "PowerShell(git *)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max --yes)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx skills add obra/superpowers@brainstorming --yes)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx skills add obra/superpowers@using-superpowers --yes)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx skills add obra/superpowers@systematic-debugging --yes)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx skills add obra/superpowers@writing-plans --yes)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx skills add obra/superpowers@requesting-code-review --yes)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); npx skills add obra/superpowers@test-driven-development --yes)",
+      "PowerShell(git config *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(ssh-keygen *)",
+      "PowerShell(New-Item *)",
+      "PowerShell($env:Path = [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\) + \";\" + [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); ssh -T git@github.com -o StrictHostKeyChecking=accept-new 2>&1)",
+      "PowerShell(git status *)",
+      "PowerShell(gh auth *)"
+    ]
+  }
+}
